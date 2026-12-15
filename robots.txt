@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muhammad-zahoor-portfolio.vercel.app/sitemap.xml
